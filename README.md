@@ -43,9 +43,6 @@ Create a `.env.local` file in the root directory:
 # API Configuration
 NEXT_PUBLIC_API_URL=http://localhost:3000
 
-# Razorpay Configuration (if using Razorpay)
-NEXT_PUBLIC_RAZORPAY_KEY_ID=your_razorpay_key_id
-RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 ```
 
 ### 3. Run Development Server
